@@ -25,7 +25,7 @@ While I am at the early stage of my professional journey, I have gained hands-on
 
 * **Simulation:** Plecs, MATLAB/Simulink, LTspice
 * **Programming:** C, Embedded C
-* **Hardware:** Arduino, basic microcontrollers
+* **Hardware:** STM32G4, Arduino, basic microcontrollers
 * **Design:** PCB design fundamentals (ALtium Designer/ KiCad)
 * **Testing:** Multimeter, Oscilloscope (basic usage), Signal Integrity, Power Integrity
 
