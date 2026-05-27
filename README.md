@@ -26,7 +26,7 @@ While I am at the early stage of my professional journey, I have gained hands-on
 * **Simulation:** Plecs, MATLAB/Simulink, LTspice
 * **Programming:** C, Embedded C
 * **Hardware:** STM32G4, Arduino, basic microcontrollers
-* **Design:** PCB design fundamentals (ALtium Designer/ KiCad)
+* **Design:** Schematic design, PCB design, Component design (schematic symbol and footprint), ALtium Designer, KiCad
 * **Testing:** Multimeter, Oscilloscope (basic usage), Signal Integrity, Power Integrity
 
 #### 📖 Continuous Learning
